@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0612">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Uma surpresa para Maria Julia">
+<meta property="og:description" content="Uma surpresa foi preparada especialmente para você...">
+<title>Para Maria Julia ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="taps" aria-hidden="true"></div>
+
+<header id="top">
+  <div id="dots" role="tablist" aria-label="Progresso"></div>
+  <button id="music" type="button" aria-pressed="false" aria-label="Ativar música">♪ <span>Música</span></button>
+</header>
+
+<main id="stage">
+  <section class="scene" id="s0" data-i="0">
+    <p class="soft big-soft">Uma surpresa foi preparada especialmente para você...</p>
+    <button class="cta" data-go="1" type="button">ABRIR MINHA SURPRESA ❤️</button>
+  </section>
+
+  <section class="scene" id="s1" data-i="1">
+    <h1 class="name">Maria Julia</h1>
+    <div class="lines">
+      <p class="tw" data-text="Você chegou à minha vida e se tornou alguém extremamente especial."></p>
+      <p class="tw" data-text="Talvez você não tenha ideia do tamanho do carinho que sinto por você."></p>
+      <p class="tw" data-text="Mesmo com tantos quilômetros entre nós, você consegue estar presente nos meus pensamentos."></p>
+    </div>
+  </section>
+
+  <section class="scene" id="s2" data-i="2">
+    <svg class="dist" viewBox="0 0 320 120" aria-hidden="true">
+      <defs>
+        <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ff4d7a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#ff6b8e"/><stop offset=".5" stop-color="#f3d28b"/><stop offset="1" stop-color="#ff6b8e"/></linearGradient>
+        <path id="h" d="M0 8 C-22 -10 -14 -30 0 -20 C14 -30 22 -10 0 8Z"/>
+      </defs>
+      <line class="beam" x1="48" y1="60" x2="272" y2="60" stroke="url(#l)" stroke-width="2" stroke-linecap="round"/>
+      <circle class="spark" r="4" cx="48" cy="60" fill="#fff4d6"/>
+      <g transform="translate(48 62)"><circle r="34" fill="url(#g)" class="pulse"/><use href="#h" fill="#ff5c85"/></g>
+      <g transform="translate(272 62)"><circle r="34" fill="url(#g)" class="pulse p2"/><use href="#h" fill="#ff5c85"/></g>
+    </svg>
+    <div class="lines fade-seq">
+      <p class="lead">A distância impede alguns abraços, mas não consegue impedir o que sinto por você.</p>
+      <p>Eu ainda não tive a oportunidade de ouvir sua voz ou sentir seu abraço pessoalmente, mas tenho muita vontade de viver esses momentos ao seu lado.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="s3" data-i="3">
+    <button class="envelope" id="env" type="button" aria-label="Abrir a carta" aria-expanded="false">
+      <span class="flap"></span><span class="seal">❤</span>
+      <span class="paper" id="paper">
+        <span class="paper-in">
+          <span class="to">Maria Julia,</span>
+          <span class="body">quero que você saiba que é muito importante para mim. Eu sei que nem sempre sou perfeito, que existem dificuldades e que a distância torna algumas coisas mais complicadas. Mas meu sentimento por você é verdadeiro. Quero ter a oportunidade de ouvir sua voz, olhar nos seus olhos, segurar sua mão e transformar todos esses momentos que hoje imaginamos em lembranças reais. Eu te amo e espero que nunca duvide do quanto você é especial para mim.</span>
+        </span>
+      </span>
+    </button>
+    <p class="hint" id="hint">Toque na carta para abri-la</p>
+  </section>
+
+  <section class="scene" id="s4" data-i="4">
+    <div class="bigheart">
+      <svg viewBox="0 0 200 180" aria-hidden="true"><defs><radialGradient id="hg" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#ff6f93"/><stop offset=".7" stop-color="#b3123f"/><stop offset="1" stop-color="#6d0a28"/></radialGradient></defs>
+      <path d="M100 168 C10 108 4 50 44 24 C70 8 94 22 100 44 C106 22 130 8 156 24 C196 50 190 108 100 168Z" fill="url(#hg)"/></svg>
+      <span class="in">MARIA JULIA ❤️</span>
+    </div>
+    <p class="final-a">Se eu pudesse escolher novamente, ainda escolheria você.</p>
+    <p class="final-b">Com amor, de alguém que mal pode esperar pelo dia em que poderá te abraçar.</p>
+    <button class="ghost" id="replay" type="button">Reviver do começo</button>
+  </section>
+</main>
+
+<nav id="nav" aria-label="Navegação">
+  <button id="prev" type="button" aria-label="Voltar">‹</button>
+  <button id="next" type="button" aria-label="Avançar">›</button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
